@@ -1,0 +1,287 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IDF-DAR Score 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 15px;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #eaeaea;
+    padding: 20px;
+    border-radius: 15px;
+}
+.logo {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.logo img {
+    max-width: 150px;
+}
+h1 {
+    text-align: center;
+    color: #0a355e;
+}
+.section {
+    margin-bottom: 20px;
+}
+.section h3 {
+    background: #0a355e;
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+label {
+    display: block;
+    margin: 4px 0;
+}
+.score-box {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+.low { background:#6aa84f; color:white; }
+.moderate { background:#e69138; color:white; }
+.high { background:#cc0000; color:white; }
+.legend-item {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: white;
+}
+.contact, .counter, .footer {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+.contact a {
+    color: #1877f2;
+    font-weight: bold;
+    text-decoration: none;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+
+<div class="logo">
+    <img src="logo.png" alt="Dr ANGAR Logo">
+</div>
+
+
+<h1>IDF-DAR Score 2026</h1>
+
+
+<form id="darForm">
+
+
+<div class="section">
+<h3>1. Pregnancy with diabetes</h3>
+<label><input type="radio" name="q1" value="6.5"> Yes</label>
+<label><input type="radio" name="q1" value="0" checked> No</label>
+</div>
+
+
+<div class="section">
+<h3>2. Type of diabetes</h3>
+<label><input type="radio" name="q2" value="1"> Type 1 diabetes / LADA</label>
+<label><input type="radio" name="q2" value="0" checked> Type 2 diabetes or other</label>
+</div>
+
+
+<div class="section">
+<h3>3. Duration of diabetes</h3>
+<label><input type="radio" name="q3" value="1"> &gt; 20 years</label>
+<label><input type="radio" name="q3" value="0.5"> 10 – 20 years</label>
+<label><input type="radio" name="q3" value="0" checked> &lt; 10 years</label>
+</div>
+
+
+<div class="section">
+<h3>4. Diabetes treatment (check all that apply)</h3>
+<label><input type="checkbox" value="2"> Premixed insulin in multiple daily injections</label>
+<label><input type="checkbox" value="1.5"> Premixed insulin in 1 injection/day</label>
+<label><input type="checkbox" value="1.5"> Insulin pump (open loop)</label>
+<label><input type="checkbox" value="1"> Automated insulin delivery system</label>
+<label><input type="checkbox" value="1"> Standard basal insulin (NPH / Glargine U100 / Detemir)</label>
+<label><input type="checkbox" value="0.75"> Ultra-long basal insulin (Glargine U300 / Degludec)</label>
+<label><input type="checkbox" value="0.75"> Rapid-acting insulin</label>
+<label><input type="checkbox" value="0.75"> Glibenclamide / Glipizide</label>
+<label><input type="checkbox" value="0.5"> Modern sulfonylureas / Repaglinide</label>
+<label><input type="checkbox" value="0.25"> ≥ 2 treatments excluding insulin and sulfonylureas / glinides</label>
+<label><input type="checkbox" value="0"> Lifestyle measures alone or monotherapy excluding insulin and sulfonylureas / glinides</label>
+</div>
+
+
+<div class="section">
+<h3>5. Hypoglycemia (last 4 weeks)</h3>
+<label><input type="radio" name="q5" value="6.5"> Asymptomatic hypoglycemia</label>
+<label><input type="radio" name="q5" value="5"> Severe hypoglycemia in the last 4 weeks</label>
+<label><input type="radio" name="q5" value="4"> &gt; 1 hypoglycemia/day</label>
+<label><input type="radio" name="q5" value="3"> 6 – 7 episodes/week</label>
+<label><input type="radio" name="q5" value="2"> 3 – 5 episodes/week</label>
+<label><input type="radio" name="q5" value="1"> 1 – 2 episodes/week</label>
+<label><input type="radio" name="q5" value="0.5"> &lt; 1 episode/week</label>
+<label><input type="radio" name="q5" value="0" checked> No hypoglycemia in the last 4 weeks</label>
+</div>
+
+
+<div class="section">
+<h3>6. HbA1c level</h3>
+<label><input type="radio" name="q6" value="1"> &gt; 9 %</label>
+<label><input type="radio" name="q6" value="0.5"> 7.5 – 9 %</label>
+<label><input type="radio" name="q6" value="0" checked> &lt; 7.5 %</label>
+</div>
+
+
+<div class="section">
+<h3>7. Blood glucose self-monitoring</h3>
+<label><input type="radio" name="q7" value="2"> Not performed</label>
+<label><input type="radio" name="q7" value="1"> Suboptimal</label>
+<label><input type="radio" name="q7" value="0"> Performed as recommended</label>
+<label><input type="radio" name="q7" value="-0.5" checked> CGM (any type)</label>
+</div>
+
+
+<div class="section">
+<h3>8. Hyperglycemic emergencies (Ketoacidosis / Hyperosmolar coma)</h3>
+<label><input type="radio" name="q8" value="3.5"> In the last month</label>
+<label><input type="radio" name="q8" value="2"> In the last 2 – 3 months</label>
+<label><input type="radio" name="q8" value="1"> In the last 4 – 6 months</label>
+<label><input type="radio" name="q8" value="0" checked> None</label>
+</div>
+
+
+<div class="section">
+<h3>9. Macrovascular complications</h3>
+<label><input type="radio" name="q9" value="6.5"> Unstable</label>
+<label><input type="radio" name="q9" value="2"> Stable</label>
+<label><input type="radio" name="q9" value="0" checked> No macrovascular complications</label>
+</div>
+
+
+<div class="section">
+<h3>10a. Nephropathy (eGFR)</h3>
+<label><input type="radio" name="q10a" value="6.5"> &lt; 30 mL/min</label>
+<label><input type="radio" name="q10a" value="4"> 30 – 45 mL/min</label>
+<label><input type="radio" name="q10a" value="2"> 45 – 60 mL/min</label>
+<label><input type="radio" name="q10a" value="0" checked> &gt; 60 mL/min</label>
+</div>
+
+
+<div class="section">
+<h3>10b. Other microvascular complications</h3>
+<label><input type="radio" name="q10b" value="3"> Three complications</label>
+<label><input type="radio" name="q10b" value="2"> Two complications</label>
+<label><input type="radio" name="q10b" value="1"> One complication</label>
+<label><input type="radio" name="q10b" value="0" checked> None</label>
+</div>
+
+
+<div class="section">
+<h3>11. Cognitive function / frailty</h3>
+<label><input type="radio" name="q11" value="6.5"> Cognitive impairment</label>
+<label><input type="radio" name="q11" value="6.5"> Advanced frailty</label>
+<label><input type="radio" name="q11" value="4"> Mild to moderate frailty</label>
+<label><input type="radio" name="q11" value="1"> &gt; 70 years without family support</label>
+<label><input type="radio" name="q11" value="0" checked> Normal</label>
+</div>
+
+
+<div class="section">
+<h3>12. Physical work</h3>
+<label><input type="radio" name="q12" value="4"> High intensity</label>
+<label><input type="radio" name="q12" value="2"> Moderate intensity</label>
+<label><input type="radio" name="q12" value="0" checked> Low intensity</label>
+</div>
+
+
+<div class="section">
+<h3>13. Therapeutic education focused on fasting</h3>
+<label><input type="radio" name="q13" value="0" checked> Yes</label>
+<label><input type="radio" name="q13" value="1"> No</label>
+</div>
+
+
+<div class="section">
+<h3>14. Fasting duration</h3>
+<label><input type="radio" name="q14" value="1"> ≥ 16 hours</label>
+<label><input type="radio" name="q14" value="0" checked> &lt; 16 hours</label>
+</div>
+
+
+</form>
+
+
+<div id="result" class="score-box low">Total score: 0</div>
+
+
+<div class="legend">
+    <div class="legend-item low">Score 0 – 3 points: Low risk</div>
+    <div class="legend-item moderate">Score 3.5 – 6 points: Moderate risk</div>
+    <div class="legend-item high">Score &gt; 6 points: High risk</div>
+</div>
+
+
+<div class="contact">
+Professional contact:
+<a href="https://www.facebook.com/MonEndocrino/" target="_blank">
+Facebook Page – Dr ANGAR / MonEndocrino
+</a>
+</div>
+
+
+<footer class="footer">
+© 2026 – All rights reserved – Dr ANGAR<br>
+IDF-DAR Score 2026 <br>
+Intended for physicians and healthcare professionals
+</footer>
+
+
+<div class="counter">
+Number of visits:
+<a href='https://free-hit-counters.net/'>https://free-hit-counters.net</a> <script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=734e10f6e0d64c645b1aa0bdf732854e68bf1f0c'></script>
+<script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1500048/t/5"></script>
+</div>
+
+
+</div>
+
+
+<script>
+function calculateScore() {
+    let total = 0;
+    document.querySelectorAll("input[type=radio]:checked").forEach(e => {
+        total += parseFloat(e.value);
+    });
+    document.querySelectorAll("input[type=checkbox]:checked").forEach(e => {
+        total += parseFloat(e.value);
+    });
+    const box = document.getElementById("result");
+    box.textContent = "Total score: " + total.toFixed(1);
+    if (total <= 3) {
+        box.className = "score-box low";
+    } else if (total <= 6) {
+        box.className = "score-box moderate";
+    } else {
+        box.className = "score-box high";
+    }
+}
+document.querySelectorAll("input").forEach(el => {
+    el.addEventListener("change", calculateScore);
+});
+</script>
+</body>
+</html>
